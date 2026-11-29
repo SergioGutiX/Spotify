@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "titulo": "El Besolla F.S",
+    "artista": "La Excepcion",
+    "genero": "Rap",
+    "album": "Aguantando el tiron",
+    "año": 2006
+  },
+  {
+    "id": 2,
+    "titulo": "WHAT U NEED? (SexPlaylist 2)",
+    "artista": "Omar Courtz",
+    "genero": "Trap",
+    "album": "POR SI MAÑANA NO ESTOY",
+    "año": 2026
+  },
+  {
+    "id": 3,
+    "titulo": "GatitaDePlanB",
+    "artista": "SAIKO",
+    "genero": "Reguetón",
+    "album": "LOS ANGELITOS",
+    "año": 2026
+  },
+  {
+    "id": 4,
+    "titulo": "Sweet Child O' Mine",
+    "artista": "Guns N' Roses",
+    "genero": "Rock",
+    "album": "Appetite for Destruction",
+    "año": 1987
+  },
+  {
+    "id": 5,
+    "titulo": "Sexy Bitch",
+    "artista": "David Guetta",
+    "genero": "Electronica",
+    "album": "One Love",
+    "año": 2009
+  },
+  {
+    "id": 6,
+    "titulo": "WHAT U NEED? (SexPlaylist 2)",
+    "artista": "Omar Courtz",
+    "genero": "Trap",
+    "album": "POR SI MAÑANA NO ESTOY",
+    "año": 2026
+  },
+  {
+    "id": 7,
+    "titulo": "SUPERESTRELLA",
+    "artista": "Aitana",
+    "genero": "Pop",
+    "album": "CUARTO AZUL",
+    "año": 2025
+  }
+]

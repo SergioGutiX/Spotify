@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "usuario": "guti",
+    "contraseña": "qwesDVarty",
+    "admin": true
+  },
+  {
+    "id": 2,
+    "usuario": "cebolla",
+    "contraseña": "costhsyraseña",
+    "admin": false
+  },
+  {
+    "id": 3,
+    "usuario": "buho",
+    "contraseña": "wrgfrare",
+    "admin": false
+  },
+  {
+    "id": 4,
+    "usuario": "tortuga",
+    "contraseña": "tortugaavervav123",
+    "admin": false
+  },
+  {
+    "id": 5,
+    "usuario": "dragon",
+    "contraseña": "dragrevatebon456",
+    "admin": false
+  },
+  {
+    "id": 6,
+    "usuario": "luna",
+    "contraseña": "luthdunfna789",
+    "admin": false
+  },
+  {
+    "id": 7,
+    "usuario": "pixel",
+    "contraseña": "pixelbbeb2026",
+    "admin": false
+  },
+  {
+    "id": 8,
+    "usuario": "admin2",
+    "contraseña": "admisybybn987",
+    "admin": true
+  },
+  {
+    "id": 9,
+    "usuario": "nube",
+    "contraseña": "nusybybe321",
+    "admin": false
+  },
+  {
+    "id": 10,
+    "usuario": "rayo",
+    "contraseña": "rayobsrbsy654",
+    "admin": false
+  }
+]

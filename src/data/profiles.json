@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "nombre": "Carlos",
+    "apellido": "Gutiérrez",
+    "fecha": "2001-10-07",
+    "edad": 25,
+    "lugar_nacimiento": "Madrid"
+  },
+  {
+    "id": 2,
+    "nombre": "Lucía",
+    "apellido": "Fernández",
+    "fecha": "1998-04-15",
+    "edad": 28,
+    "lugar_nacimiento": "Barcelona"
+  },
+  {
+    "id": 3,
+    "nombre": "Daniel",
+    "apellido": "Martínez",
+    "fecha": "2003-12-22",
+    "edad": 22,
+    "lugar_nacimiento": "Valencia"
+  },
+  {
+    "id": 4,
+    "nombre": "Sofía",
+    "apellido": "López",
+    "fecha": "1995-07-30",
+    "edad": 31,
+    "lugar_nacimiento": "Sevilla"
+  },
+  {
+    "id": 5,
+    "nombre": "Pablo",
+    "apellido": "Rodríguez",
+    "fecha": "2000-02-11",
+    "edad": 26,
+    "lugar_nacimiento": "A Coruña"
+  },
+  {
+    "id": 6,
+    "nombre": "Marina",
+    "apellido": "Sánchez",
+    "fecha": "2005-09-18",
+    "edad": 21,
+    "lugar_nacimiento": "Vigo"
+  },
+  {
+    "id": 7,
+    "nombre": "Adrián",
+    "apellido": "Pérez",
+    "fecha": "1992-01-05",
+    "edad": 34,
+    "lugar_nacimiento": "Bilbao"
+  },
+  {
+    "id": 8,
+    "nombre": "Elena",
+    "apellido": "Gómez",
+    "fecha": "2002-06-25",
+    "edad": 24,
+    "lugar_nacimiento": "Granada"
+  },
+  {
+    "id": 9,
+    "nombre": "Javier",
+    "apellido": "Díaz",
+    "fecha": "1999-11-13",
+    "edad": 27,
+    "lugar_nacimiento": "Málaga"
+  },
+  {
+    "id": 10,
+    "nombre": "Paula",
+    "apellido": "Romero",
+    "fecha": "2004-03-08",
+    "edad": 22,
+    "lugar_nacimiento": "Santiago de Compostela"
+  }
+]
