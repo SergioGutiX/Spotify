@@ -11,7 +11,8 @@ const getOneProfile = (id) => {
 const createProfile = (newProfile) => {
     const profile = {
         id: Math.max(...profilesJson.map((p) => Number(p.id)), 0) + 1,
-        ...newProfile
+        ...newProfile,
+        fecha: new Date(newProfile.fecha).toISOString().split('T')[0]
     }
     profilesJson.push(profile)
     saveToJSON("profiles", profilesJson)
@@ -25,7 +26,8 @@ const updateProfile = (id, body) => {
 
     profilesJson[index] = {
         ...profilesJson[index],
-        ...body
+        ...body,
+        fecha: new Date(body.fecha).toISOString().split('T')[0]
     }
     saveToJSON("profiles", profilesJson)
     return getOneProfile(id)

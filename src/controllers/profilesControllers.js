@@ -19,7 +19,11 @@ const getOneProfile = (req, res) => {
 const createProfile = (req, res) => {
     const profile = req.body
     const newProfile = profilesServices.createProfile(profile)
-    return res.status(201).json({ newProfile })
+    const profileResponse = {
+        ...newProfile,
+        fecha: new Date(newProfile.fecha).toISOString().substring(0, 10)
+    }
+    return res.status(201).json(profileResponse)
 }
 
 const updateProfile = (req, res) => {
